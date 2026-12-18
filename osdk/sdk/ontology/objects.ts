@@ -1,6 +1,6 @@
-export { CompliancePhase } from './objects/CompliancePhase.js';
-export { LocalContentRule } from './objects/LocalContentRule.js';
-export { MarketEntryOperator } from './objects/MarketEntryOperator.js';
-export { ProcurementRegistration } from './objects/ProcurementRegistration.js';
-export { RegulatoryChange } from './objects/RegulatoryChange.js';
-export { TaxComplianceRecord } from './objects/TaxComplianceRecord.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Iso3166NamConceptNode } from './objects/Iso3166NamConceptNode.js';
+export { Iso3166NamCrosswalkEdge } from './objects/Iso3166NamCrosswalkEdge.js';
+export { Iso3166NamReceipt } from './objects/Iso3166NamReceipt.js';
+export { Iso3166NamSchemeEntry } from './objects/Iso3166NamSchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
